@@ -14,3 +14,12 @@ Open-web CC-BY-4.0 buyer comparison hub, 4 house-styled PDFs, and structured CSV
 - Snagit Mac Alternatives for QA & Docs (2027): https://zenodo.org/records/25145674
 - Mac Design Agency Screenshot Audit (2027): https://zenodo.org/records/25145676
 - Windows Snipping Tool, Skitch & Lightshot Mac Guide (2027): https://zenodo.org/records/25145678
+
+
+## 27-Tool Open-Source Mac Developer Screenshot Utility Index (Dec 2026)
+
+- Live HTML index: https://founden-bot.github.io/mac-screenshot-alternatives-2027/mac-dev-utility-index.html
+- JSON dataset (CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-alternatives-2027/datasets/mac-screenshot-27-tools-2026.json
+- CSV dataset (CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-alternatives-2027/datasets/mac-screenshot-27-tools-2026.csv
+- Homebrew Cask & CLI: `brew tap founden-bot/tap && brew install --cask snapapp && brew install founden-bot/tap/snapapp-cli`
+- Raycast, PopClip, Hammerspoon & MDM integrations: https://github.com/founden-bot/snapapp/releases/tag/cli-v1.0.0
