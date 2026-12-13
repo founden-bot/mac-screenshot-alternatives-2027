@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-2027 Open-Source Mac Developer Screenshot Utility Index (27 Verified Tools)</title>
+<meta name="description" content="Verified pricing, Apple Silicon architecture, Homebrew Cask commands, and offline privacy audit across 27 Mac screenshot and workflow capture tools.">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:1080px;margin:0 auto;padding:32px 20px;color:#0f172a;background:#f8f9fc;line-height:1.55}
+h1{font-size:2rem;letter-spacing:-0.03em;margin-bottom:8px}
+.sub{color:#475569;margin-bottom:24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 28px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px}
+.primary{background:#0075DE;color:#fff}
+.secondary{background:#D9ECFA;color:#004a8f}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;border:1px solid #e2e8f0;font-size:13px}
+th,td{padding:10px 12px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:600}
+code{background:#f1f5f9;padding:2px 5px;border-radius:4px;font-size:12px}
+a{color:#0075DE}
+pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:10px;overflow-x:auto;font-size:13px}
+</style>
+</head>
+<body>
+<h1>Open-Source Mac Developer Screenshot Utility Index (27 Verified Tools)</h1>
+<p class="sub">Checked December 13, 2026 · CC-BY-4.0 Dataset (<a href="datasets/mac-screenshot-27-tools-2026.json">JSON</a> · <a href="datasets/mac-screenshot-27-tools-2026.csv">CSV</a>) · Maintained by <a href="https://snapapp.im/">SnapApp</a></p>
+<div class="cta">
+  <a class="btn primary" href="https://snapapp.im/download">Download SnapApp (Notarized Mac DMG)</a>
+  <a class="btn secondary" href="https://snapapp.im/pricing">Solo Lifetime ($19.99 once)</a>
+  <a class="btn secondary" href="https://snapapp.im/teams">Team Packs ($149 5-Seat / $299 Unlimited)</a>
+  <a class="btn secondary" href="https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app">Homebrew &amp; MDM Guide</a>
+</div>
+<pre>brew tap founden-bot/tap &amp;&amp; brew install --cask snapapp
+brew install founden-bot/tap/snapapp-cli</pre>
+<table>
+<thead><tr><th>App</th><th>Verified Pricing</th><th>Apple Silicon / Runtime</th><th>Homebrew</th><th>Offline</th></tr></thead>
+<tbody><tr><td><a href="https://snapapp.im/download">SnapApp</a></td><td>Free core; $19.99 once Pro / $149 5-seat / $299 unlimited</td><td>Native Swift/AppKit (~4.2 MB)</td><td><code>brew tap founden-bot/tap && brew install --cask snapapp</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/cleanshot-x-alternative">CleanShot X</a></td><td>$35 once (+$19/yr updates) or $10/user/mo Cloud</td><td>Native macOS</td><td><code>brew install --cask cleanshot</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/shottr-alternative">Shottr</a></td><td>Free personal; $12 once commercial</td><td>Native macOS</td><td><code>brew install --cask shottr</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/snagit-alternative-mac">Snagit</a></td><td>$39/user/yr subscription</td><td>Universal macOS</td><td><code>brew install --cask snagit</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/gyazo-alternative-mac">Gyazo</a></td><td>Free (ads/10 cap); ~$5.99/mo yearly Pro; ~$10/mo Teams</td><td>Cloud menu bar helper</td><td><code>brew install --cask gyazo</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/flameshot-alternative-mac">Flameshot</a></td><td>Free (GPLv3 open source)</td><td>Qt5/Qt6 port (Sequoia TCC caveats)</td><td><code>brew install --cask flameshot</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/droplr-alternative-mac">Droplr</a></td><td>$6/mo yearly Pro Plus; $7/user/mo Team</td><td>Cloud menu bar uploader</td><td><code>brew install --cask droplr</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/capto-alternative-mac">Capto</a></td><td>$29.99 once or Setapp</td><td>Native macOS video+library suite</td><td><code>N/A (MAS / Direct)</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/screenfloat-alternative-mac">ScreenFloat</a></td><td>$17.99 once or Setapp</td><td>Native macOS + iCloud sync</td><td><code>N/A (MAS / Direct)</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/awesome-screenshot-alternative-mac">Awesome Screenshot</a></td><td>Free (100 cap); $5-$8/mo Pro; $8/seat/mo Workspace</td><td>Browser extension + desktop helper</td><td><code>N/A (Browser ext)</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/scribe-alternative-mac">Scribe (ScribeHow)</a></td><td>$25/mo yearly Personal; $13/seat/mo Team (min 5)</td><td>Browser ext + desktop recorder</td><td><code>N/A (Direct)</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/tango-alternative-mac">Tango</a></td><td>Free (5 cap); $15-$22/user/mo yearly Pro</td><td>Browser ext + desktop recorder</td><td><code>N/A (Direct)</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/screen-studio-alternative-mac">Screen Studio</a></td><td>$9/mo yearly ($108/yr) or $29/mo (one-time discontinued)</td><td>GPU video studio</td><td><code>brew install --cask screen-studio</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/nimbus-capture-alternative-mac">Nimbus Capture (FuseBase)</a></td><td>FuseBase workspace ~$32-$39/mo</td><td>Browser extension + portal</td><td><code>N/A (Browser ext)</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/ishot-alternative-mac">iShot</a></td><td>Free core; ~$12.99 Pro MAS IAP</td><td>Native macOS MAS</td><td><code>N/A (Mac App Store)</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/pixpin-alternative-mac">PixPin</a></td><td>Free core; ~$29/yr Pro membership</td><td>Cross-platform C++ desktop</td><td><code>brew install --cask pixpin</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/xnip-alternative-mac">Xnip</a></td><td>Free (watermarked Pro); MAS IAP</td><td>Native macOS MAS</td><td><code>N/A (Mac App Store)</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/screenpresso-for-mac">Screenpresso</a></td><td>Windows-only ($29.99 perpetual)</td><td>No macOS build</td><td><code>N/A (Windows only)</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/faststone-capture-for-mac">FastStone Capture</a></td><td>Windows-only ($29.95 lifetime)</td><td>No macOS build</td><td><code>N/A (Windows only)</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/guidde-alternative-mac">Guidde</a></td><td>$19/creator/mo Pro; $39/creator/mo Business (desktop)</td><td>Chrome ext + cloud AI video</td><td><code>N/A (Web SaaS)</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/techsmith-capture-alternative-mac">TechSmith Capture / Jing</a></td><td>Discontinued (pushed to $39/yr Snagit)</td><td>Discontinued</td><td><code>N/A (Retired)</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/monosnap-alternative">Monosnap</a></td><td>Free personal; $14.49/mo ($85.99/yr) commercial</td><td>macOS app + cloud</td><td><code>brew install --cask monosnap</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/xnapper-alternative">Xnapper</a></td><td>Free (watermark); $29.99 once (1 yr updates) / $5/mo team</td><td>Native macOS</td><td><code>brew install --cask xnapper</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/snipaste-alternative-mac">Snipaste</a></td><td>Free personal; $8.99+ commercial</td><td>Cross-platform Qt/C++</td><td><code>brew install --cask snipaste</code></td><td>Yes</td></tr>
+<tr><td><a href="https://snapapp.im/dropshare-alternative">Dropshare</a></td><td>$39 once (v6, 3 Macs) or Setapp</td><td>Native macOS uploader</td><td><code>brew install --cask dropshare</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/zight-alternative">Zight (CloudApp)</a></td><td>Free (no blur); $9.95-$12/user/mo yearly</td><td>macOS app + cloud links</td><td><code>brew install --cask zight</code></td><td>Cloud</td></tr>
+<tr><td><a href="https://snapapp.im/markup-hero-alternative">Markup Hero</a></td><td>Free (25 cap); $4/mo yearly; $199 lifetime</td><td>Cross-platform + cloud</td><td><code>N/A (Direct)</code></td><td>Cloud</td></tr></tbody>
+</table>
+<h2>Developer Workflow Playbooks</h2>
+<ul>
+  <li><a href="https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app">Deploy a Mac Screenshot App via Homebrew Cask &amp; Jamf/Kandji MDM</a></li>
+  <li><a href="https://snapapp.im/guides/multi-monitor-4k-5k-retina-screenshots-mac">Multi-Monitor &amp; 4K/5K Retina Screenshots on Apple Silicon</a></li>
+  <li><a href="https://snapapp.im/guides/soc2-hipaa-screenshot-redaction-mac">SOC 2, HIPAA &amp; ISO 27001 Solid-Black Screenshot Redaction on Mac</a></li>
+  <li><a href="https://snapapp.im/guides/offline-apple-vision-ocr-screenshots-mac">Offline Apple Vision OCR for Mac Screenshots (22 Languages)</a></li>
+  <li><a href="https://snapapp.im/guides/mac-screenshot-app-apple-silicon-memory-and-battery">Native Swift vs Electron &amp; Qt Screenshot Apps on Apple Silicon</a></li>
+  <li><a href="https://snapapp.im/guides/mac-screenshot-app-for-cybersecurity-and-pentest-reports">Best Mac Screenshot App for Cybersecurity &amp; Pentest Evidence</a></li>
+</ul>
+</body>
+</html>

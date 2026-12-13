@@ -1,0 +1,251 @@
+{
+  "updated": "2026-12-13",
+  "license": "CC-BY-4.0",
+  "source": "https://snapapp.im/mac-screenshot-apps-compared",
+  "count": 27,
+  "tools": [
+    {
+      "name": "SnapApp",
+      "pricing": "Free core; $19.99 once Pro / $149 5-seat / $299 unlimited",
+      "model": "one-time",
+      "appleSilicon": "Native Swift/AppKit (~4.2 MB)",
+      "homebrew": "brew tap founden-bot/tap && brew install --cask snapapp",
+      "offline": true,
+      "page": "https://snapapp.im/download"
+    },
+    {
+      "name": "CleanShot X",
+      "pricing": "$35 once (+$19/yr updates) or $10/user/mo Cloud",
+      "model": "hybrid",
+      "appleSilicon": "Native macOS",
+      "homebrew": "brew install --cask cleanshot",
+      "offline": false,
+      "page": "https://snapapp.im/cleanshot-x-alternative"
+    },
+    {
+      "name": "Shottr",
+      "pricing": "Free personal; $12 once commercial",
+      "model": "one-time",
+      "appleSilicon": "Native macOS",
+      "homebrew": "brew install --cask shottr",
+      "offline": true,
+      "page": "https://snapapp.im/shottr-alternative"
+    },
+    {
+      "name": "Snagit",
+      "pricing": "$39/user/yr subscription",
+      "model": "subscription",
+      "appleSilicon": "Universal macOS",
+      "homebrew": "brew install --cask snagit",
+      "offline": false,
+      "page": "https://snapapp.im/snagit-alternative-mac"
+    },
+    {
+      "name": "Gyazo",
+      "pricing": "Free (ads/10 cap); ~$5.99/mo yearly Pro; ~$10/mo Teams",
+      "model": "subscription",
+      "appleSilicon": "Cloud menu bar helper",
+      "homebrew": "brew install --cask gyazo",
+      "offline": false,
+      "page": "https://snapapp.im/gyazo-alternative-mac"
+    },
+    {
+      "name": "Flameshot",
+      "pricing": "Free (GPLv3 open source)",
+      "model": "free-oss",
+      "appleSilicon": "Qt5/Qt6 port (Sequoia TCC caveats)",
+      "homebrew": "brew install --cask flameshot",
+      "offline": true,
+      "page": "https://snapapp.im/flameshot-alternative-mac"
+    },
+    {
+      "name": "Droplr",
+      "pricing": "$6/mo yearly Pro Plus; $7/user/mo Team",
+      "model": "subscription",
+      "appleSilicon": "Cloud menu bar uploader",
+      "homebrew": "brew install --cask droplr",
+      "offline": false,
+      "page": "https://snapapp.im/droplr-alternative-mac"
+    },
+    {
+      "name": "Capto",
+      "pricing": "$29.99 once or Setapp",
+      "model": "one-time",
+      "appleSilicon": "Native macOS video+library suite",
+      "homebrew": "N/A (MAS / Direct)",
+      "offline": true,
+      "page": "https://snapapp.im/capto-alternative-mac"
+    },
+    {
+      "name": "ScreenFloat",
+      "pricing": "$17.99 once or Setapp",
+      "model": "one-time",
+      "appleSilicon": "Native macOS + iCloud sync",
+      "homebrew": "N/A (MAS / Direct)",
+      "offline": true,
+      "page": "https://snapapp.im/screenfloat-alternative-mac"
+    },
+    {
+      "name": "Awesome Screenshot",
+      "pricing": "Free (100 cap); $5-$8/mo Pro; $8/seat/mo Workspace",
+      "model": "subscription",
+      "appleSilicon": "Browser extension + desktop helper",
+      "homebrew": "N/A (Browser ext)",
+      "offline": false,
+      "page": "https://snapapp.im/awesome-screenshot-alternative-mac"
+    },
+    {
+      "name": "Scribe (ScribeHow)",
+      "pricing": "$25/mo yearly Personal; $13/seat/mo Team (min 5)",
+      "model": "subscription",
+      "appleSilicon": "Browser ext + desktop recorder",
+      "homebrew": "N/A (Direct)",
+      "offline": false,
+      "page": "https://snapapp.im/scribe-alternative-mac"
+    },
+    {
+      "name": "Tango",
+      "pricing": "Free (5 cap); $15-$22/user/mo yearly Pro",
+      "model": "subscription",
+      "appleSilicon": "Browser ext + desktop recorder",
+      "homebrew": "N/A (Direct)",
+      "offline": false,
+      "page": "https://snapapp.im/tango-alternative-mac"
+    },
+    {
+      "name": "Screen Studio",
+      "pricing": "$9/mo yearly ($108/yr) or $29/mo (one-time discontinued)",
+      "model": "subscription",
+      "appleSilicon": "GPU video studio",
+      "homebrew": "brew install --cask screen-studio",
+      "offline": false,
+      "page": "https://snapapp.im/screen-studio-alternative-mac"
+    },
+    {
+      "name": "Nimbus Capture (FuseBase)",
+      "pricing": "FuseBase workspace ~$32-$39/mo",
+      "model": "subscription",
+      "appleSilicon": "Browser extension + portal",
+      "homebrew": "N/A (Browser ext)",
+      "offline": false,
+      "page": "https://snapapp.im/nimbus-capture-alternative-mac"
+    },
+    {
+      "name": "iShot",
+      "pricing": "Free core; ~$12.99 Pro MAS IAP",
+      "model": "one-time",
+      "appleSilicon": "Native macOS MAS",
+      "homebrew": "N/A (Mac App Store)",
+      "offline": true,
+      "page": "https://snapapp.im/ishot-alternative-mac"
+    },
+    {
+      "name": "PixPin",
+      "pricing": "Free core; ~$29/yr Pro membership",
+      "model": "subscription",
+      "appleSilicon": "Cross-platform C++ desktop",
+      "homebrew": "brew install --cask pixpin",
+      "offline": true,
+      "page": "https://snapapp.im/pixpin-alternative-mac"
+    },
+    {
+      "name": "Xnip",
+      "pricing": "Free (watermarked Pro); MAS IAP",
+      "model": "subscription",
+      "appleSilicon": "Native macOS MAS",
+      "homebrew": "N/A (Mac App Store)",
+      "offline": true,
+      "page": "https://snapapp.im/xnip-alternative-mac"
+    },
+    {
+      "name": "Screenpresso",
+      "pricing": "Windows-only ($29.99 perpetual)",
+      "model": "windows-only",
+      "appleSilicon": "No macOS build",
+      "homebrew": "N/A (Windows only)",
+      "offline": true,
+      "page": "https://snapapp.im/screenpresso-for-mac"
+    },
+    {
+      "name": "FastStone Capture",
+      "pricing": "Windows-only ($29.95 lifetime)",
+      "model": "windows-only",
+      "appleSilicon": "No macOS build",
+      "homebrew": "N/A (Windows only)",
+      "offline": true,
+      "page": "https://snapapp.im/faststone-capture-for-mac"
+    },
+    {
+      "name": "Guidde",
+      "pricing": "$19/creator/mo Pro; $39/creator/mo Business (desktop)",
+      "model": "subscription",
+      "appleSilicon": "Chrome ext + cloud AI video",
+      "homebrew": "N/A (Web SaaS)",
+      "offline": false,
+      "page": "https://snapapp.im/guidde-alternative-mac"
+    },
+    {
+      "name": "TechSmith Capture / Jing",
+      "pricing": "Discontinued (pushed to $39/yr Snagit)",
+      "model": "discontinued",
+      "appleSilicon": "Discontinued",
+      "homebrew": "N/A (Retired)",
+      "offline": false,
+      "page": "https://snapapp.im/techsmith-capture-alternative-mac"
+    },
+    {
+      "name": "Monosnap",
+      "pricing": "Free personal; $14.49/mo ($85.99/yr) commercial",
+      "model": "subscription",
+      "appleSilicon": "macOS app + cloud",
+      "homebrew": "brew install --cask monosnap",
+      "offline": false,
+      "page": "https://snapapp.im/monosnap-alternative"
+    },
+    {
+      "name": "Xnapper",
+      "pricing": "Free (watermark); $29.99 once (1 yr updates) / $5/mo team",
+      "model": "hybrid",
+      "appleSilicon": "Native macOS",
+      "homebrew": "brew install --cask xnapper",
+      "offline": true,
+      "page": "https://snapapp.im/xnapper-alternative"
+    },
+    {
+      "name": "Snipaste",
+      "pricing": "Free personal; $8.99+ commercial",
+      "model": "one-time",
+      "appleSilicon": "Cross-platform Qt/C++",
+      "homebrew": "brew install --cask snipaste",
+      "offline": true,
+      "page": "https://snapapp.im/snipaste-alternative-mac"
+    },
+    {
+      "name": "Dropshare",
+      "pricing": "$39 once (v6, 3 Macs) or Setapp",
+      "model": "one-time",
+      "appleSilicon": "Native macOS uploader",
+      "homebrew": "brew install --cask dropshare",
+      "offline": false,
+      "page": "https://snapapp.im/dropshare-alternative"
+    },
+    {
+      "name": "Zight (CloudApp)",
+      "pricing": "Free (no blur); $9.95-$12/user/mo yearly",
+      "model": "subscription",
+      "appleSilicon": "macOS app + cloud links",
+      "homebrew": "brew install --cask zight",
+      "offline": false,
+      "page": "https://snapapp.im/zight-alternative"
+    },
+    {
+      "name": "Markup Hero",
+      "pricing": "Free (25 cap); $4/mo yearly; $199 lifetime",
+      "model": "hybrid",
+      "appleSilicon": "Cross-platform + cloud",
+      "homebrew": "N/A (Direct)",
+      "offline": false,
+      "page": "https://snapapp.im/markup-hero-alternative"
+    }
+  ]
+}
