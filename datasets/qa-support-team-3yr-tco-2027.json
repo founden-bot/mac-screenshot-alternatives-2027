@@ -1,0 +1,609 @@
+{
+  "title": "2026-2027 Mac QA, Engineering & Support Team 3-Year Screenshot TCO Benchmark",
+  "updated": "2026-12-13",
+  "license": "CC-BY-4.0",
+  "source": "https://snapapp.im/teams",
+  "mac_app_store": "https://apps.apple.com/app/id6817683799?mt=12&pt=129133584&ct=gh-pages-pack",
+  "rows": [
+    {
+      "competitor": "CleanShot X Pro Cloud",
+      "seats": 1,
+      "competitor_3yr_usd": 360,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 340.01,
+      "savings_pct": 94.4,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "CleanShot X Pro Cloud",
+      "seats": 5,
+      "competitor_3yr_usd": 1800,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 1651,
+      "savings_pct": 91.7,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "CleanShot X Pro Cloud",
+      "seats": 10,
+      "competitor_3yr_usd": 3600,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 3301,
+      "savings_pct": 91.7,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "CleanShot X Pro Cloud",
+      "seats": 15,
+      "competitor_3yr_usd": 5400,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 5101,
+      "savings_pct": 94.5,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "CleanShot X Pro Cloud",
+      "seats": 25,
+      "competitor_3yr_usd": 9000,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 8701,
+      "savings_pct": 96.7,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "CleanShot X Pro Cloud",
+      "seats": 50,
+      "competitor_3yr_usd": 18000,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 17701,
+      "savings_pct": 98.3,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Snagit Individual/Team",
+      "seats": 1,
+      "competitor_3yr_usd": 117,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 97.01,
+      "savings_pct": 82.9,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "Snagit Individual/Team",
+      "seats": 5,
+      "competitor_3yr_usd": 585,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 436,
+      "savings_pct": 74.5,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Snagit Individual/Team",
+      "seats": 10,
+      "competitor_3yr_usd": 1170,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 871,
+      "savings_pct": 74.4,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Snagit Individual/Team",
+      "seats": 15,
+      "competitor_3yr_usd": 1755,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 1456,
+      "savings_pct": 83,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Snagit Individual/Team",
+      "seats": 25,
+      "competitor_3yr_usd": 2925,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 2626,
+      "savings_pct": 89.8,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Snagit Individual/Team",
+      "seats": 50,
+      "competitor_3yr_usd": 5850,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 5551,
+      "savings_pct": 94.9,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Loom Business",
+      "seats": 1,
+      "competitor_3yr_usd": 540,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 520.01,
+      "savings_pct": 96.3,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "Loom Business",
+      "seats": 5,
+      "competitor_3yr_usd": 2700,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 2551,
+      "savings_pct": 94.5,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Loom Business",
+      "seats": 10,
+      "competitor_3yr_usd": 5400,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 5101,
+      "savings_pct": 94.5,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Loom Business",
+      "seats": 15,
+      "competitor_3yr_usd": 8100,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 7801,
+      "savings_pct": 96.3,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Loom Business",
+      "seats": 25,
+      "competitor_3yr_usd": 13500,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 13201,
+      "savings_pct": 97.8,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Loom Business",
+      "seats": 50,
+      "competitor_3yr_usd": 27000,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 26701,
+      "savings_pct": 98.9,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Scribe Pro Team (5-seat min)",
+      "seats": 1,
+      "competitor_3yr_usd": 900,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 880.01,
+      "savings_pct": 97.8,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "Scribe Pro Team (5-seat min)",
+      "seats": 5,
+      "competitor_3yr_usd": 2340,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 2191,
+      "savings_pct": 93.6,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Scribe Pro Team (5-seat min)",
+      "seats": 10,
+      "competitor_3yr_usd": 4680,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 4381,
+      "savings_pct": 93.6,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Scribe Pro Team (5-seat min)",
+      "seats": 15,
+      "competitor_3yr_usd": 7020,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 6721,
+      "savings_pct": 95.7,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Scribe Pro Team (5-seat min)",
+      "seats": 25,
+      "competitor_3yr_usd": 11700,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 11401,
+      "savings_pct": 97.4,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Scribe Pro Team (5-seat min)",
+      "seats": 50,
+      "competitor_3yr_usd": 23400,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 23101,
+      "savings_pct": 98.7,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Tango Pro",
+      "seats": 1,
+      "competitor_3yr_usd": 792,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 772.01,
+      "savings_pct": 97.5,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "Tango Pro",
+      "seats": 5,
+      "competitor_3yr_usd": 2700,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 2551,
+      "savings_pct": 94.5,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Tango Pro",
+      "seats": 10,
+      "competitor_3yr_usd": 5400,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 5101,
+      "savings_pct": 94.5,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Tango Pro",
+      "seats": 15,
+      "competitor_3yr_usd": 8100,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 7801,
+      "savings_pct": 96.3,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Tango Pro",
+      "seats": 25,
+      "competitor_3yr_usd": 13500,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 13201,
+      "savings_pct": 97.8,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Tango Pro",
+      "seats": 50,
+      "competitor_3yr_usd": 27000,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 26701,
+      "savings_pct": 98.9,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Guidde Business (Desktop)",
+      "seats": 1,
+      "competitor_3yr_usd": 1404,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 1384.01,
+      "savings_pct": 98.6,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "Guidde Business (Desktop)",
+      "seats": 5,
+      "competitor_3yr_usd": 7020,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 6871,
+      "savings_pct": 97.9,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Guidde Business (Desktop)",
+      "seats": 10,
+      "competitor_3yr_usd": 14040,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 13741,
+      "savings_pct": 97.9,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Guidde Business (Desktop)",
+      "seats": 15,
+      "competitor_3yr_usd": 21060,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 20761,
+      "savings_pct": 98.6,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Guidde Business (Desktop)",
+      "seats": 25,
+      "competitor_3yr_usd": 35100,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 34801,
+      "savings_pct": 99.1,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Guidde Business (Desktop)",
+      "seats": 50,
+      "competitor_3yr_usd": 70200,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 69901,
+      "savings_pct": 99.6,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Zight Collaborate",
+      "seats": 1,
+      "competitor_3yr_usd": 358,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 338.01,
+      "savings_pct": 94.4,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "Zight Collaborate",
+      "seats": 5,
+      "competitor_3yr_usd": 2160,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 2011,
+      "savings_pct": 93.1,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Zight Collaborate",
+      "seats": 10,
+      "competitor_3yr_usd": 4320,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 4021,
+      "savings_pct": 93.1,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Zight Collaborate",
+      "seats": 15,
+      "competitor_3yr_usd": 6480,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 6181,
+      "savings_pct": 95.4,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Zight Collaborate",
+      "seats": 25,
+      "competitor_3yr_usd": 10800,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 10501,
+      "savings_pct": 97.2,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Zight Collaborate",
+      "seats": 50,
+      "competitor_3yr_usd": 21600,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 21301,
+      "savings_pct": 98.6,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Droplr Team",
+      "seats": 1,
+      "competitor_3yr_usd": 216,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 196.01,
+      "savings_pct": 90.7,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "Droplr Team",
+      "seats": 5,
+      "competitor_3yr_usd": 1260,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 1111,
+      "savings_pct": 88.2,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Droplr Team",
+      "seats": 10,
+      "competitor_3yr_usd": 2520,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 2221,
+      "savings_pct": 88.1,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Droplr Team",
+      "seats": 15,
+      "competitor_3yr_usd": 3780,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 3481,
+      "savings_pct": 92.1,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Droplr Team",
+      "seats": 25,
+      "competitor_3yr_usd": 6300,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 6001,
+      "savings_pct": 95.3,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Droplr Team",
+      "seats": 50,
+      "competitor_3yr_usd": 12600,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 12301,
+      "savings_pct": 97.6,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Gyazo Pro / Teams",
+      "seats": 1,
+      "competitor_3yr_usd": 216,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 196.01,
+      "savings_pct": 90.7,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "Gyazo Pro / Teams",
+      "seats": 5,
+      "competitor_3yr_usd": 1800,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 1651,
+      "savings_pct": 91.7,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Gyazo Pro / Teams",
+      "seats": 10,
+      "competitor_3yr_usd": 3600,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 3301,
+      "savings_pct": 91.7,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Gyazo Pro / Teams",
+      "seats": 15,
+      "competitor_3yr_usd": 5400,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 5101,
+      "savings_pct": 94.5,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Gyazo Pro / Teams",
+      "seats": 25,
+      "competitor_3yr_usd": 9000,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 8701,
+      "savings_pct": 96.7,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Gyazo Pro / Teams",
+      "seats": 50,
+      "competitor_3yr_usd": 18000,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 17701,
+      "savings_pct": 98.3,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Screen Studio Yearly",
+      "seats": 1,
+      "competitor_3yr_usd": 324,
+      "snapapp_plan": "Solo Lifetime ($19.99 once)",
+      "snapapp_3yr_usd": 19.99,
+      "savings_3yr_usd": 304.01,
+      "savings_pct": 93.8,
+      "checkout_url": "https://snapapp.im/pricing"
+    },
+    {
+      "competitor": "Screen Studio Yearly",
+      "seats": 5,
+      "competitor_3yr_usd": 1620,
+      "snapapp_plan": "5-Seat Team Lifetime ($149 once)",
+      "snapapp_3yr_usd": 149,
+      "savings_3yr_usd": 1471,
+      "savings_pct": 90.8,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Screen Studio Yearly",
+      "seats": 10,
+      "competitor_3yr_usd": 3240,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 2941,
+      "savings_pct": 90.8,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Screen Studio Yearly",
+      "seats": 15,
+      "competitor_3yr_usd": 4860,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 4561,
+      "savings_pct": 93.8,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Screen Studio Yearly",
+      "seats": 25,
+      "competitor_3yr_usd": 8100,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 7801,
+      "savings_pct": 96.3,
+      "checkout_url": "https://snapapp.im/teams"
+    },
+    {
+      "competitor": "Screen Studio Yearly",
+      "seats": 50,
+      "competitor_3yr_usd": 16200,
+      "snapapp_plan": "Unlimited Agency Lifetime ($299 once)",
+      "snapapp_3yr_usd": 299,
+      "savings_3yr_usd": 15901,
+      "savings_pct": 98.2,
+      "checkout_url": "https://snapapp.im/teams"
+    }
+  ]
+}
