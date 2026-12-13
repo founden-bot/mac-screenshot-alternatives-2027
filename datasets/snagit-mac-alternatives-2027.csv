@@ -1,0 +1,7 @@
+tool,license_type,qa_team_10_3yr_usd,installer_size,offline_ocr,numbered_steps,pii_blackout,cloud_required,procurement_invoice
+SnapApp 0.3.38,One-time perpetual (Solo $10 YE26 / $19.99 reg; 5-Mac $149; Unlimited $299),299.0,~4.4 MB Universal,Apple Vision (local),Auto-increment 1-2-3,Irreversible solid + blur,No,Instant Stripe VAT/EIN PDF
+TechSmith Snagit (Mac),Mandatory annual subscription ($39-$48/seat/yr),1170.0,~400+ MB cross-platform,Grab Text (local),Yes + templates,Simplify / Blur,Optional (Screencast),Per-seat annual PO / renewal
+CleanShot X Cloud Pro,Annual subscription ($120/seat/yr),3600.0,~35 MB,Yes,Yes,Yes,Core feature,Annual per-seat subscription
+Markup Hero,Annual subscription ($48/seat/yr),1440.0,Desktop + Chrome,No,Manual text,Blur only,Yes (cloud canvas),Annual per-seat subscription
+Zight (CloudApp),Annual subscription ($119-$155/seat/yr),4662.0,~150 MB,Cloud-assisted,Limited,Basic blur,Yes (hosted link),Annual per-seat subscription
+Loom Business,Annual subscription ($180/seat/yr),5400.0,~250 MB,No,No,No,Yes (cloud video),Annual per-seat subscription

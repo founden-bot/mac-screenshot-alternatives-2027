@@ -1,0 +1,49 @@
+{
+  "report": "2027 Mac Design Agency & Creative Studio Screenshot Tool Audit",
+  "publisher": "SnapApp (O-mega Enterprise, Inc.)",
+  "published_date": "2026-12-13",
+  "license": "CC-BY-4.0",
+  "urls": {
+    "download": "https://snapapp.im/download",
+    "pricing": "https://snapapp.im/pricing",
+    "teams": "https://snapapp.im/teams",
+    "appsumo": "https://appsumo.com/pl/11ryMr3oyVN/",
+    "homebrew": "brew tap founden-bot/tap && brew install --cask snapapp"
+  },
+  "benchmarks": [
+    {
+      "agency_size_macs": 5,
+      "snapapp_3yr_usd": 149,
+      "cleanshot_basic_3yr_usd": 365,
+      "snagit_3yr_usd": 585,
+      "cleanshot_cloud_pro_3yr_usd": 1800,
+      "loom_business_3yr_usd": 2700,
+      "snapapp_savings_vs_cloud_pro_usd": 1651
+    },
+    {
+      "agency_size_macs": 12,
+      "snapapp_3yr_usd": 299,
+      "cleanshot_basic_3yr_usd": 876,
+      "snagit_3yr_usd": 1404,
+      "cleanshot_cloud_pro_3yr_usd": 4320,
+      "loom_business_3yr_usd": 6480,
+      "snapapp_savings_vs_cloud_pro_usd": 4021
+    },
+    {
+      "agency_size_macs": 25,
+      "snapapp_3yr_usd": 299,
+      "cleanshot_basic_3yr_usd": 1825,
+      "snagit_3yr_usd": 2925,
+      "cleanshot_cloud_pro_3yr_usd": 9000,
+      "loom_business_3yr_usd": 13500,
+      "snapapp_savings_vs_cloud_pro_usd": 8701
+    }
+  ],
+  "agency_requirements": [
+    "Fast arrows, boxes, callout labels, and auto-incrementing 1-2-3 steps for Figma/staging UI critiques",
+    "Zero automatic cloud uploads so unreleased client brand work never leaks onto public URLs",
+    "Irreversible solid pixel blackout for client API keys, staging URLs, and customer emails",
+    "One-time Unlimited Agency Pack ($299 once) with instant Stripe VAT/EIN PDF invoice for client-billable software budgets",
+    "Instant team rollout via Homebrew Cask, direct Apple-notarized DMG, Mac App Store, or Setapp"
+  ]
+}
