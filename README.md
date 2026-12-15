@@ -47,3 +47,10 @@ Open-web CC-BY-4.0 buyer comparison hub, 4 house-styled PDFs, and structured CSV
 - [27-Tool Verified Mac Screenshot Switcher Matrix (PDF)](https://founden-bot.github.io/mac-screenshot-alternatives-2027/pdfs/snapapp-27-tool-mac-screenshot-switcher-matrix-2027.pdf)
 - [Homebrew, CLI, Raycast & Jamf/Kandji MDM Kit (PDF)](https://founden-bot.github.io/mac-screenshot-alternatives-2027/pdfs/snapapp-homebrew-mdm-apple-silicon-deployment-kit-2027.pdf)
 - [QA & Support 3-Year Team TCO Dataset (JSON)](https://founden-bot.github.io/mac-screenshot-alternatives-2027/datasets/qa-support-team-3yr-tco-2027.json) / [CSV](https://founden-bot.github.io/mac-screenshot-alternatives-2027/datasets/qa-support-team-3yr-tco-2027.csv)
+
+
+## 2026-2027 Best Mac Screenshot & Annotation App Buyer's Guide
+
+- [Best Mac Screenshot & Annotation App (Interactive Picker & 3-Year Cost Matrix)](https://snapapp.im/best-mac-screenshot-annotation-app) ([GitHub Pages mirror](https://founden-bot.github.io/mac-screenshot-alternatives-2027/best-mac-screenshot-annotation-app-2027.html))
+- Head-to-head showdowns: [CleanShot X vs Shottr](https://snapapp.im/cleanshot-x-vs-shottr) | [CleanShot X vs Snagit](https://snapapp.im/cleanshot-x-vs-snagit) | [CleanShot X vs Xnapper](https://snapapp.im/cleanshot-x-vs-xnapper) | [Shottr vs Snagit](https://snapapp.im/shottr-vs-snagit) | [Shottr vs Xnapper](https://snapapp.im/shottr-vs-xnapper) | [Shottr vs Snipaste](https://snapapp.im/shottr-vs-snipaste) | [CleanShot X vs Monosnap](https://snapapp.im/cleanshot-x-vs-monosnap) | [CleanShot X vs Zight](https://snapapp.im/cleanshot-x-vs-zight) | [CleanShot X vs Snipaste](https://snapapp.im/cleanshot-x-vs-snipaste)
+- Direct Pro Checkout (no account required first): [Solo Lifetime ($9.99 with SNAPAPPYE26 through Dec 31, reg. $19.99)](https://snapapp.im/pricing#buy) | [Team Packs ($149 for 5 Macs / $299 Unlimited)](https://snapapp.im/teams)
