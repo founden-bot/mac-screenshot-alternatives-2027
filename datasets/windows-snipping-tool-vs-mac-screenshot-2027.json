@@ -1,0 +1,95 @@
+{
+  "title": "Windows 11 Snipping Tool vs Built-In macOS Shift+Command+5 vs SnapApp (2026-2027)",
+  "checked": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "canonical_matrix_url": "https://snapapp.im/windows-snipping-tool-vs-mac-screenshot",
+  "new_mac_setup_url": "https://snapapp.im/new-mac-setup-from-windows",
+  "direct_download_url": "https://snapapp.im/download",
+  "homebrew_command": "brew tap founden-bot/tap && brew install --cask snapapp",
+  "snapapp_version": "0.3.40",
+  "pricing_checked_2026_12_17": {
+    "snapapp_free": "$0 forever (area snip, freeze open menus, arrows, boxes, pen, text, highlights, auto-archive)",
+    "snapapp_pro_lifetime": "$19.99 once ($9.99 once through Dec 31, 2026 with code SNAPAPPYE26 on snapapp.im/pricing; all updates forever)",
+    "snapapp_team_5": "$149 once (5 Macs)",
+    "snapapp_agency_unlimited": "$299 once (unlimited Macs)",
+    "shottr": "$12 once (work license, up to 5 Macs; includes scrolling capture)",
+    "cleanshot_x_basic": "$35 once (1 Mac, +$19/yr for updates after year 1; includes video & scrolling)",
+    "snagit": "$39/yr subscription only (Win + Mac; includes video & scrolling)"
+  },
+  "six_gaps_in_builtin_macos_shift_command_5": [
+    "No blur or pixelate brush in macOS Markup",
+    "No irreversible solid-black PII redaction tool",
+    "No 1-click OCR text extraction inside the snip editor (requires saving and opening Preview for Live Text)",
+    "No auto-incrementing numbered step badges (1, 2, 3)",
+    "Pressing Shift+Command+4 closes open dropdowns and hover menus (requires manual timer in Shift+Command+5)",
+    "Saves generic timestamp PNGs directly onto the Desktop unless reconfigured, or clipboard-only with a 4-key chord"
+  ],
+  "rows": [
+    {
+      "task": "Snip selected area",
+      "windows": "Win+Shift+S",
+      "macos": "Shift+Cmd+4 (file) / Ctrl+Shift+Cmd+4 (clipboard)",
+      "snapapp": "Cmd+Shift+2 straight into editor (Free)"
+    },
+    {
+      "task": "Freeze open dropdowns & hover menus",
+      "windows": "Delay timer only",
+      "macos": "Manual timer only",
+      "snapapp": "Instant screen freeze on shortcut (Free)"
+    },
+    {
+      "task": "Instant editor window on release",
+      "windows": "Yes",
+      "macos": "Fading 5s corner thumbnail",
+      "snapapp": "Yes, immediate native editor (Free)"
+    },
+    {
+      "task": "Arrows, boxes, pen, text, highlights",
+      "windows": "Yes",
+      "macos": "Markup (clipped to edges)",
+      "snapapp": "Formal & Doodle styles + auto-expanding canvas (Free)"
+    },
+    {
+      "task": "Blur or pixelate names/emails",
+      "windows": "No",
+      "macos": "No",
+      "snapapp": "1-drag local Gaussian blur & pixelate (Pro)"
+    },
+    {
+      "task": "Irreversible solid-black PII redaction",
+      "windows": "Quick Redact",
+      "macos": "No",
+      "snapapp": "Local solid blackout over regions or words (Pro)"
+    },
+    {
+      "task": "Copy text (OCR) from snip",
+      "windows": "Text Actions",
+      "macos": "Must save & open in Preview",
+      "snapapp": "1-click offline Apple Vision OCR (Pro)"
+    },
+    {
+      "task": "Numbered 1-2-3 steps",
+      "windows": "No",
+      "macos": "No",
+      "snapapp": "Auto-incrementing step badges (Pro)"
+    },
+    {
+      "task": "Copy & auto-archive off Desktop",
+      "windows": "Yes (Pictures\\Screenshots)",
+      "macos": "Desktop clutter by default",
+      "snapapp": "Cmd+C copies & closes + named PNGs in Pictures/SnapApp (Free)"
+    },
+    {
+      "task": "100% local offline processing",
+      "windows": "Yes",
+      "macos": "Yes",
+      "snapapp": "Yes, ~4.2 MB macOS 14+ native app, zero cloud (Free)"
+    },
+    {
+      "task": "Screen video & scrolling capture",
+      "windows": "Video yes, scroll no",
+      "macos": "Video yes, scroll no",
+      "snapapp": "Not included (static screenshots only)"
+    }
+  ]
+}
