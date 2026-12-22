@@ -7,7 +7,7 @@
     "download": "https://snapapp.im/download",
     "pricing": "https://snapapp.im/pricing",
     "teams": "https://snapapp.im/teams",
-    "appsumo": "https://appsumo.com/pl/11ryMr3oyVN/",
+    "itch_io": "https://snapapp.itch.io/snapapp-pro-mac",
     "homebrew": "brew tap founden-bot/tap && brew install --cask snapapp"
   },
   "benchmarks": [

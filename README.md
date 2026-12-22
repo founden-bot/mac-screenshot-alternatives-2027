@@ -6,7 +6,7 @@ Open-web CC-BY-4.0 buyer comparison hub, 4 house-styled PDFs, and structured CSV
 - **Direct Notarized Mac Download (v0.3.38, ~4.4 MB):** https://snapapp.im/download
 - **Homebrew Install:** `brew tap founden-bot/tap && brew install --cask snapapp`
 - **Solo Pro Lifetime ($10 YE26 with SNAPAPPYE26 / $19.99 reg):** https://snapapp.im/pricing
-- **Official $9 AppSumo Lifetime Deal:** https://appsumo.com/pl/11ryMr3oyVN/
+- **Solo Lifetime on itch.io ($9.99 once):** https://snapapp.itch.io/snapapp-pro-mac
 - **Team Lifetime Packs ($149 5-Mac / $299 Unlimited Agency, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
 
 ## Permanent Zenodo DOIs
