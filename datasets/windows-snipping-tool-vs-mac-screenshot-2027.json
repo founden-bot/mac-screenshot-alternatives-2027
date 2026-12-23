@@ -89,7 +89,7 @@
       "task": "Screen video & scrolling capture",
       "windows": "Video yes, scroll no",
       "macos": "Video yes, scroll no",
-      "snapapp": "Not included (static screenshots only)"
+      "snapapp": "Scrolling yes since 0.3.45 (free up to 3 screens, any length with Pro), video no"
     }
   ]
 }
