@@ -3,11 +3,11 @@
 Open-web CC-BY-4.0 buyer comparison hub, 4 house-styled PDFs, and structured CSV/JSON datasets auditing macOS 14+ screenshot and annotation alternatives to CleanShot X, TechSmith Snagit, Shottr, Loom Business, Zight, Markup Hero, Lightshot, Evernote Skitch, and ShareX.
 
 - **Live Web Hub:** https://founden-bot.github.io/mac-screenshot-alternatives-2027/
-- **Direct Notarized Mac Download (v0.3.38, ~4.4 MB):** https://snapapp.im/download
+- **Direct Notarized Mac Download (v0.3.46, Universal DMG):** https://snapapp.im/download
 - **Homebrew Install:** `brew tap founden-bot/tap && brew install --cask snapapp`
 - **Solo Pro Lifetime ($10 YE26 with SNAPAPPYE26 / $19.99 reg):** https://snapapp.im/pricing
 - **Solo Lifetime on itch.io ($9.99 once):** https://snapapp.itch.io/snapapp-pro-mac
-- **Team Lifetime Packs ($149 5-Mac / $299 Unlimited Agency, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
+- **Mac Team Lifetime Packs (5 Macs $149 / 10 Macs $249 / Unlimited $299 once, instant Stripe VAT/EIN invoice):** https://snapapp.im/teams
 
 ## Permanent Zenodo DOIs
 - CleanShot X Alternatives (2027): https://zenodo.org/records/25145670
@@ -54,3 +54,11 @@ Open-web CC-BY-4.0 buyer comparison hub, 4 house-styled PDFs, and structured CSV
 - [Best Mac Screenshot & Annotation App (Interactive Picker & 3-Year Cost Matrix)](https://snapapp.im/best-mac-screenshot-annotation-app) ([GitHub Pages mirror](https://founden-bot.github.io/mac-screenshot-alternatives-2027/best-mac-screenshot-annotation-app-2027.html))
 - Head-to-head showdowns: [CleanShot X vs Shottr](https://snapapp.im/cleanshot-x-vs-shottr) | [CleanShot X vs Snagit](https://snapapp.im/cleanshot-x-vs-snagit) | [CleanShot X vs Xnapper](https://snapapp.im/cleanshot-x-vs-xnapper) | [Shottr vs Snagit](https://snapapp.im/shottr-vs-snagit) | [Shottr vs Xnapper](https://snapapp.im/shottr-vs-xnapper) | [Shottr vs Snipaste](https://snapapp.im/shottr-vs-snipaste) | [CleanShot X vs Monosnap](https://snapapp.im/cleanshot-x-vs-monosnap) | [CleanShot X vs Zight](https://snapapp.im/cleanshot-x-vs-zight) | [CleanShot X vs Snipaste](https://snapapp.im/cleanshot-x-vs-snipaste)
 - Direct Pro Checkout (no account required first): [Solo Lifetime ($9.99 with SNAPAPPYE26 through Dec 31, reg. $19.99)](https://snapapp.im/pricing#buy) | [Team Packs ($149 for 5 Macs / $299 Unlimited)](https://snapapp.im/teams)
+
+## Web App Image Annotation & Self-Hosted Bug-Report Widget (Dec 26, 2026)
+
+- **SnapApp Annotate SDK (24 KB gzipped, zero dependencies, strict CSP, irreversible redaction):** $199 once (One product), $499 once (All your products), $1,490 once (Developer tools / OEM) vs Pintura (EUR 749/yr/seat) and Marker.io/Usersnap ($708-$3,948/yr). Live demos: [snapapp.im/annotate](https://snapapp.im/annotate)
+- **MIT Self-Hosted Bug-Report Widget (Jira, Linear, GitHub Issues, Webhook):** [github.com/founden-bot/self-hosted-bug-report-widget](https://github.com/founden-bot/self-hosted-bug-report-widget) | Sandbox: [snapapp.im/annotate/bug-report-widget](https://snapapp.im/annotate/bug-report-widget)
+- **Runnable StackBlitz Examples (React, Uppy, CKEditor 5):** [github.com/founden-bot/snapapp-annotate/tree/main/examples](https://github.com/founden-bot/snapapp-annotate/tree/main/examples)
+- **Interactive Bug-Report & SOP Templates (Jira, Linear, Notion, GitHub Issues):** [snapapp.im/templates](https://snapapp.im/templates)
+- **AI Buying-Agent & MCP Endpoints:** [snapapp.im/agents.md](https://snapapp.im/agents.md) | [snapapp.im/llms.txt](https://snapapp.im/llms.txt) | Official MCP Registry `im.snapapp/mac-screenshots` v1.7.0 (`https://snapapp.im/api/mcp`)
